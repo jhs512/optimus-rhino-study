@@ -1,0 +1,286 @@
+mesh,source_name,layer,material,parent_joint,source_guid,triangles
+01_Head_Smoked_visor_and_crown_01,01 Head / Smoked visor and crown 01,01 Head,NB3 10151C,Neck yaw,a554ca3c-6b19-4687-b693-dd6ff3c6684d,1792
+01_Head_Cyan_temple_return_02,01 Head / Cyan temple return 02,01 Head,NB3 44E8FF,Neck yaw,fab3c194-bbb9-4948-9e41-d86315096bee,31140
+01_Head_Cyan_temple_return_03,01 Head / Cyan temple return 03,01 Head,NB3 44E8FF,Neck yaw,1464c161-01b0-483b-8739-24d566d0e610,31396
+01_Head_Rear_light_bridge_04,01 Head / Rear light bridge 04,01 Head,NB3 44E8FF,Neck yaw,d592c836-2275-48fd-9a7a-9246fece5569,8100
+02_Collar_Neck_and_trapezius_01,02 Collar / Neck and trapezius 01,02 Collar,NB3 353942,Waist twist,8b386fd8-5551-44a2-a016-96d42087f9cf,1152
+03_Thorax_Thoracic_chassis_01,03 Thorax / Thoracic chassis 01,03 Thorax,NB3 353942,Waist twist,b4ed221a-38aa-4ca9-a1e2-937bd2fbe56f,1280
+03_Thorax_Sternum_shield_02,03 Thorax / Sternum shield 02,03 Thorax,NB3 F1F3F6,Waist twist,dd5a29bb-764b-4f5c-b989-b52f5bcfd918,1280
+03_Thorax_Scapular_cover_R_03,03 Thorax / Scapular cover R 03,03 Thorax,NB3 F1F3F6,Waist twist,bfbf7d78-2dbb-48ed-a2b9-5a056896390d,1024
+03_Thorax_Shoulder_welt_04,03 Thorax / Shoulder welt 04,03 Thorax,NB3 10151C,Waist twist,e0de189e-ae87-47fc-ba64-ddaa3cbf9230,12452
+03_Thorax_Scapular_cover_L_05,03 Thorax / Scapular cover L 05,03 Thorax,NB3 F1F3F6,Waist twist,544ba7e6-8eb2-492c-979b-d7990609bb9d,1024
+03_Thorax_Shoulder_welt_06,03 Thorax / Shoulder welt 06,03 Thorax,NB3 10151C,Waist twist,584d9dc1-b846-4423-a963-b5cda87897ae,12452
+03_Thorax_Dorsal_spine_07,03 Thorax / Dorsal spine 07,03 Thorax,NB3 353942,Waist twist,6fa5775b-634c-4627-8ffa-8683336e642e,512
+03_Thorax_Spine_inset_08,03 Thorax / Spine inset 08,03 Thorax,NB3 10151C,Waist twist,2069b0d2-279e-4b0e-9e16-038d483ebe21,512
+03_Thorax_Rear_service_plate_09,03 Thorax / Rear service plate 09,03 Thorax,NB3 353942,Waist twist,f391feea-5628-47b5-8625-354c833501b6,384
+04_Lumbar_Spinal_column_01,04 Lumbar / Spinal column 01,04 Lumbar,NB3 10151C,Pelvis,8055249a-f151-4acf-9b41-1b558844baca,2140
+04_Lumbar_Waist_bellows_704_02,04 Lumbar / Waist bellows 704 02,04 Lumbar,NB3 353942,Pelvis,37b7b01b-df15-41ac-9efa-3b859eb00b6b,528
+04_Lumbar_Waist_bellows_713_03,04 Lumbar / Waist bellows 713 03,04 Lumbar,NB3 353942,Pelvis,beb2342a-fe15-4590-902b-3b2d10a3d1b2,528
+04_Lumbar_Waist_bellows_722_04,04 Lumbar / Waist bellows 722 04,04 Lumbar,NB3 353942,Pelvis,24fa6bc9-07e9-4a96-9cdb-2ffccbf8dcc6,528
+04_Lumbar_Waist_bellows_731_05,04 Lumbar / Waist bellows 731 05,04 Lumbar,NB3 353942,Pelvis,461817e2-c5c9-40f0-a44d-606fc209f50c,528
+04_Lumbar_Waist_bellows_740_06,04 Lumbar / Waist bellows 740 06,04 Lumbar,NB3 353942,Pelvis,fbd95bd9-4835-4efc-849f-6e98ce96c6f9,528
+04_Lumbar_Waist_bellows_749_07,04 Lumbar / Waist bellows 749 07,04 Lumbar,NB3 353942,Pelvis,3efff4fd-2c7f-4e9c-89b1-cc60062fa682,528
+05_Pelvis_Pelvic_bridge_01,05 Pelvis / Pelvic bridge 01,05 Pelvis,NB3 353942,Pelvis,48ed3b0b-e681-4a15-abe9-b344ef633565,1024
+05_Pelvis_Sacral_plate_02,05 Pelvis / Sacral plate 02,05 Pelvis,NB3 F1F3F6,Pelvis,399de2b9-7708-40e3-a7d0-c28a8d0380da,640
+06_L_Drives_Shoulder_0_01,06 L Drives / Shoulder 0 01,06 L Drives,NB3 10151C,Waist twist,a72521f2-e17a-4363-874c-ce36b5d91978,1072
+06_L_Drives_Shoulder_1_02,06 L Drives / Shoulder 1 02,06 L Drives,NB3 353942,Waist twist,12e00ba9-d346-4205-a555-94e05bc53412,816
+06_L_Drives_Shoulder_2_03,06 L Drives / Shoulder 2 03,06 L Drives,NB3 80868D,Waist twist,1aa65cb2-bdd1-4d44-a19a-85a7ed2215ff,432
+06_L_Drives_Shoulder_3_04,06 L Drives / Shoulder 3 04,06 L Drives,NB3 80868D,Waist twist,420e873a-6754-4712-81ed-dca29fad5a1e,432
+06_L_Drives_Shoulder_4_05,06 L Drives / Shoulder 4 05,06 L Drives,NB3 353942,Waist twist,ab3187aa-445b-4603-91d6-b0e6b37a70bf,528
+06_L_Drives_Shoulder_5_06,06 L Drives / Shoulder 5 06,06 L Drives,NB3 80868D,Waist twist,d894021d-b9d7-407f-be8f-5644ac95e70c,444
+06_L_Drives_Shoulder_6_07,06 L Drives / Shoulder 6 07,06 L Drives,NB3 353942,Waist twist,59d6be93-65f7-40df-9f5f-1830ac841df7,460
+06_L_Drives_Elbow_0_08,06 L Drives / Elbow 0 08,06 L Drives,NB3 10151C,L Shoulder,00b4304f-099a-4f74-880e-0b28adc961e6,1172
+06_L_Drives_Elbow_1_09,06 L Drives / Elbow 1 09,06 L Drives,NB3 353942,L Shoulder,6a9290bd-233b-49a0-81d8-d1faa26278e4,816
+06_L_Drives_Elbow_2_10,06 L Drives / Elbow 2 10,06 L Drives,NB3 80868D,L Shoulder,92eebe44-0005-4916-abce-955c806859e9,404
+06_L_Drives_Elbow_3_11,06 L Drives / Elbow 3 11,06 L Drives,NB3 80868D,L Shoulder,0afb5320-ebc1-46f2-abd1-c0f901462ccd,404
+06_L_Drives_Elbow_4_12,06 L Drives / Elbow 4 12,06 L Drives,NB3 353942,L Shoulder,b4ceee70-e4d5-4455-af68-36b6b4271d9e,528
+06_L_Drives_Elbow_5_13,06 L Drives / Elbow 5 13,06 L Drives,NB3 80868D,L Shoulder,e5a02fa6-d5a4-4b17-88fd-48b493642350,400
+06_L_Drives_Elbow_6_14,06 L Drives / Elbow 6 14,06 L Drives,NB3 353942,L Shoulder,6ff81bb4-100a-41e4-94ac-aea026ad7f61,268
+06_L_Drives_Wrist_0_15,06 L Drives / Wrist 0 15,06 L Drives,NB3 10151C,L Elbow,754efd6f-1847-4024-bf7b-e437840f1216,1392
+06_L_Drives_Wrist_1_16,06 L Drives / Wrist 1 16,06 L Drives,NB3 353942,L Elbow,5592670c-e698-4155-9349-8cf4ac1d03c0,1264
+06_L_Drives_Wrist_2_17,06 L Drives / Wrist 2 17,06 L Drives,NB3 80868D,L Elbow,470df7ad-0dc6-4547-ab76-198dbf2be4d3,368
+06_L_Drives_Wrist_3_18,06 L Drives / Wrist 3 18,06 L Drives,NB3 80868D,L Elbow,18ff7d55-edda-4c05-b20e-0745b625cd80,368
+06_L_Drives_Wrist_4_19,06 L Drives / Wrist 4 19,06 L Drives,NB3 353942,L Elbow,dedead80-b7b3-4fa7-b61f-3c3a15d89ba9,268
+06_L_Drives_Wrist_5_20,06 L Drives / Wrist 5 20,06 L Drives,NB3 80868D,L Elbow,74969eaa-e9a6-45f7-a1f9-544b98401254,160
+06_L_Drives_Wrist_6_21,06 L Drives / Wrist 6 21,06 L Drives,NB3 353942,L Elbow,93fa6f3c-609d-4aec-b51b-70a37578fbfb,160
+06_L_Drives_Hip_0_22,06 L Drives / Hip 0 22,06 L Drives,NB3 10151C,Pelvis,eeb9a152-af8a-4197-8738-8eaf5a6c67ff,1584
+06_L_Drives_Hip_1_23,06 L Drives / Hip 1 23,06 L Drives,NB3 353942,Pelvis,7586caba-433b-4a07-ae94-385a68ba195b,1072
+06_L_Drives_Hip_2_24,06 L Drives / Hip 2 24,06 L Drives,NB3 80868D,Pelvis,f61b1816-bc6a-4309-a241-6136254af3fa,444
+06_L_Drives_Hip_3_25,06 L Drives / Hip 3 25,06 L Drives,NB3 80868D,Pelvis,ba7f718a-9926-479f-a6cf-120e75b7c3b5,444
+06_L_Drives_Hip_4_26,06 L Drives / Hip 4 26,06 L Drives,NB3 353942,Pelvis,3790fa73-384c-49f1-9fd1-a2082bb49950,528
+06_L_Drives_Hip_5_27,06 L Drives / Hip 5 27,06 L Drives,NB3 80868D,Pelvis,e586e5e5-e261-4bfc-844f-f4e05b32d7e5,444
+06_L_Drives_Hip_6_28,06 L Drives / Hip 6 28,06 L Drives,NB3 353942,Pelvis,80c885fc-05f5-4f5c-8fde-b8ad7b8fbb52,268
+06_L_Drives_Knee_0_29,06 L Drives / Knee 0 29,06 L Drives,NB3 10151C,L Hip,b030e138-88dd-4401-9ed1-4038d114c03f,1456
+06_L_Drives_Knee_1_30,06 L Drives / Knee 1 30,06 L Drives,NB3 353942,L Hip,fa349e5e-2291-4969-b403-98c8861328b6,1072
+06_L_Drives_Knee_2_31,06 L Drives / Knee 2 31,06 L Drives,NB3 80868D,L Hip,ad851fb2-0590-4d6a-9ffb-f77b459924b4,432
+06_L_Drives_Knee_3_32,06 L Drives / Knee 3 32,06 L Drives,NB3 80868D,L Hip,d0ff6a88-94b3-4b91-b6b4-aa21c55c848e,432
+06_L_Drives_Knee_4_33,06 L Drives / Knee 4 33,06 L Drives,NB3 353942,L Hip,83392e92-070e-41e1-a6e7-31e6a644f0ca,528
+06_L_Drives_Knee_5_34,06 L Drives / Knee 5 34,06 L Drives,NB3 80868D,L Hip,c58ca388-6c34-4c79-8888-e5cdaf7d2153,444
+06_L_Drives_Knee_6_35,06 L Drives / Knee 6 35,06 L Drives,NB3 353942,L Hip,f047e70e-e0bb-446b-8b09-1208898212d7,452
+06_L_Drives_Ankle_0_36,06 L Drives / Ankle 0 36,06 L Drives,NB3 10151C,L Knee,9dd802f8-f5ef-4b9d-a2c0-3f2518fd32bd,1212
+06_L_Drives_Ankle_1_37,06 L Drives / Ankle 1 37,06 L Drives,NB3 353942,L Knee,523d2b4a-6e7f-42d9-b855-3a7a971a1165,912
+06_L_Drives_Ankle_2_38,06 L Drives / Ankle 2 38,06 L Drives,NB3 80868D,L Knee,8f54550b-056d-4cc9-833f-8d47ebd3846f,444
+06_L_Drives_Ankle_3_39,06 L Drives / Ankle 3 39,06 L Drives,NB3 80868D,L Knee,8031625e-b308-4c4b-bf9c-1c0086bb03ea,444
+06_L_Drives_Ankle_4_40,06 L Drives / Ankle 4 40,06 L Drives,NB3 353942,L Knee,2eda0ff3-69dc-4f8a-8d5b-5d373c84148f,400
+06_L_Drives_Ankle_5_41,06 L Drives / Ankle 5 41,06 L Drives,NB3 80868D,L Knee,2e493234-d11c-4a6c-b681-4354e0a2a0cb,268
+06_L_Drives_Ankle_6_42,06 L Drives / Ankle 6 42,06 L Drives,NB3 353942,L Knee,603b278b-c09b-4cdb-9ae7-86b56c2edc29,160
+06_L_Drives_Lumbar_conduit_43,06 L Drives / Lumbar conduit 43,06 L Drives,NB3 10151C,Pelvis,4667064d-6582-4aee-98eb-09fc2ea47262,12556
+06_L_Drives_Rear_conduit_44,06 L Drives / Rear conduit 44,06 L Drives,NB3 10151C,Pelvis,c2a0587f-d023-4ed0-9a5c-f521862a5a12,12964
+10_L_Upper_arm_Deltoid_shell_01,10 L Upper arm / Deltoid shell 01,10 L Upper arm,NB3 F1F3F6,L Shoulder,482c9ef6-d203-417b-a4ba-cc04898a1f5b,896
+10_L_Upper_arm_Biceps_coupling_02,10 L Upper arm / Biceps coupling 02,10 L Upper arm,NB3 10151C,L Shoulder,8559fcd5-1b84-40b3-b94d-d62593d45304,700
+10_L_Upper_arm_Biceps_sleeve_03,10 L Upper arm / Biceps sleeve 03,10 L Upper arm,NB3 F1F3F6,L Shoulder,d3498cfc-1bea-4a94-8e11-e029bfa73ae3,512
+10_L_Upper_arm_Elbow_stem_04,10 L Upper arm / Elbow stem 04,10 L Upper arm,NB3 353942,L Shoulder,62611d61-28f2-423c-998c-b7f81e8017ac,1552
+11_L_Forearm_Ulna_01,11 L Forearm / Ulna 01,11 L Forearm,NB3 353942,L Elbow,d0a5cbaa-a4b9-46eb-b0f5-8caada7ac459,3600
+11_L_Forearm_Elbow_scoop_02,11 L Forearm / Elbow scoop 02,11 L Forearm,NB3 F1F3F6,L Elbow,1a48dd66-0d8f-4977-95fe-727afcfdfa6a,512
+11_L_Forearm_Cuff_seam_03,11 L Forearm / Cuff seam 03,11 L Forearm,NB3 10151C,L Elbow,d27cf0e7-f795-45d5-81ee-bc38261ee2b2,688
+11_L_Forearm_Wrist_taper_04,11 L Forearm / Wrist taper 04,11 L Forearm,NB3 F1F3F6,L Elbow,7a2e81f8-1abd-4169-9d6a-ae6de89fc42e,512
+11_L_Forearm_Cuff_channel_05,11 L Forearm / Cuff channel 05,11 L Forearm,NB3 10151C,L Elbow,51b7faea-72c8-4684-8553-1f3fc0482234,1908
+11_L_Forearm_Cuff_piston_06,11 L Forearm / Cuff piston 06,11 L Forearm,NB3 80868D,L Elbow,a485e0d2-7976-4eaa-bcfa-443d02965a2c,1212
+11_L_Forearm_Pushrod_07,11 L Forearm / Pushrod 07,11 L Forearm,NB3 353942,L Elbow,6f526ae8-168a-4efb-85e6-f630810ec10a,2692
+11_L_Forearm_Cuff_channel_08,11 L Forearm / Cuff channel 08,11 L Forearm,NB3 10151C,L Elbow,829aab9a-9b94-435e-8b9f-761276e8f082,1896
+11_L_Forearm_Cuff_piston_09,11 L Forearm / Cuff piston 09,11 L Forearm,NB3 80868D,L Elbow,154dca94-4ef3-445f-9d8c-4140323b44eb,1100
+11_L_Forearm_Pushrod_10,11 L Forearm / Pushrod 10,11 L Forearm,NB3 353942,L Elbow,7ccb4219-255c-4309-93af-64e3b4c1c5b7,2412
+12_L_Hand_Palm_01,12 L Hand / Palm 01,12 L Hand,NB3 353942,L Wrist,b24405da-8017-46a0-9e05-1ea02495d747,512
+12_L_Hand_Metacarpal_shield_02,12 L Hand / Metacarpal shield 02,12 L Hand,NB3 F1F3F6,L Wrist,bccebd9a-a452-4c47-901e-7ac0d0366a5f,512
+12_L_Hand_Index1_knuckle_03,12 L Hand / Index1 knuckle 03,12 L Hand,NB3 353942,L Wrist,fdd36b7b-fe75-4d8c-822a-47c0cc684446,3968
+12_L_Hand_Index1_link_04,12 L Hand / Index1 link 04,12 L Hand,NB3 F1F3F6,L Wrist,1f38c31c-9c8d-4c8a-be5f-5c06a07d3704,1660
+12_L_Hand_Index2_knuckle_05,12 L Hand / Index2 knuckle 05,12 L Hand,NB3 353942,L Wrist,2dc71bda-2526-4a9a-8f50-7023cad831f5,3968
+12_L_Hand_Index2_link_06,12 L Hand / Index2 link 06,12 L Hand,NB3 F1F3F6,L Wrist,612c9ffa-db64-4808-a8a5-b0a3daf981e0,1644
+12_L_Hand_Index3_knuckle_07,12 L Hand / Index3 knuckle 07,12 L Hand,NB3 353942,L Wrist,507b0aa1-190e-4a2c-9419-b73ba0ba4745,3968
+12_L_Hand_Index3_link_08,12 L Hand / Index3 link 08,12 L Hand,NB3 F1F3F6,L Wrist,4cbad0bf-6800-4537-bd34-c0d2cb104f5e,1718
+12_L_Hand_Index3_tip_09,12 L Hand / Index3 tip 09,12 L Hand,NB3 F1F3F6,L Wrist,ee6b84e2-7c0b-4b0e-8695-a51a841fd8a4,3968
+12_L_Hand_Middle1_knuckle_10,12 L Hand / Middle1 knuckle 10,12 L Hand,NB3 353942,L Wrist,a076ff86-d7ab-44ec-9e70-cd3d72bba26e,3968
+12_L_Hand_Middle1_link_11,12 L Hand / Middle1 link 11,12 L Hand,NB3 F1F3F6,L Wrist,c923bdac-7c79-4530-9771-7c475668fff8,1688
+12_L_Hand_Middle2_knuckle_12,12 L Hand / Middle2 knuckle 12,12 L Hand,NB3 353942,L Wrist,6fcfed52-3768-467d-933d-3a99f286726a,3968
+12_L_Hand_Middle2_link_13,12 L Hand / Middle2 link 13,12 L Hand,NB3 F1F3F6,L Wrist,2e5c21da-04c1-4ed8-8fca-4acd47be4ae0,1664
+12_L_Hand_Middle3_knuckle_14,12 L Hand / Middle3 knuckle 14,12 L Hand,NB3 353942,L Wrist,5462b979-de59-492d-a927-09216182fa57,3968
+12_L_Hand_Middle3_link_15,12 L Hand / Middle3 link 15,12 L Hand,NB3 F1F3F6,L Wrist,824e15dc-64d2-41c4-a181-1d69c0dba351,1688
+12_L_Hand_Middle3_tip_16,12 L Hand / Middle3 tip 16,12 L Hand,NB3 F1F3F6,L Wrist,471adbf4-4d1e-4b8b-bf58-7951e254562a,3968
+12_L_Hand_Ring1_knuckle_17,12 L Hand / Ring1 knuckle 17,12 L Hand,NB3 353942,L Wrist,99c23dc1-ce8e-4da9-9c08-33255bf11cc9,3968
+12_L_Hand_Ring1_link_18,12 L Hand / Ring1 link 18,12 L Hand,NB3 F1F3F6,L Wrist,3cc028ea-5212-4417-ab24-b7de3dd5f073,1656
+12_L_Hand_Ring2_knuckle_19,12 L Hand / Ring2 knuckle 19,12 L Hand,NB3 353942,L Wrist,6535c984-5498-429d-873a-6abab932eb13,3968
+12_L_Hand_Ring2_link_20,12 L Hand / Ring2 link 20,12 L Hand,NB3 F1F3F6,L Wrist,5d0fddf7-8a77-4e63-b3ca-7e636336fe2b,1672
+12_L_Hand_Ring3_knuckle_21,12 L Hand / Ring3 knuckle 21,12 L Hand,NB3 353942,L Wrist,4b3842e1-2c3d-482a-bcfb-60a7ba5904f2,3968
+12_L_Hand_Ring3_link_22,12 L Hand / Ring3 link 22,12 L Hand,NB3 F1F3F6,L Wrist,439ef954-bda8-4cb1-932b-ac067570e1d2,1676
+12_L_Hand_Ring3_tip_23,12 L Hand / Ring3 tip 23,12 L Hand,NB3 F1F3F6,L Wrist,917ab287-bb85-4f67-a738-359d024637b4,3968
+12_L_Hand_Little1_knuckle_24,12 L Hand / Little1 knuckle 24,12 L Hand,NB3 353942,L Wrist,13530e70-3aef-4fda-8672-55554e9a9346,3968
+12_L_Hand_Little1_link_25,12 L Hand / Little1 link 25,12 L Hand,NB3 F1F3F6,L Wrist,90e8a420-e3c8-4604-8163-208a32e39210,1428
+12_L_Hand_Little2_knuckle_26,12 L Hand / Little2 knuckle 26,12 L Hand,NB3 353942,L Wrist,2463f56c-b2c0-444b-8e89-8c2f2e847b76,3968
+12_L_Hand_Little2_link_27,12 L Hand / Little2 link 27,12 L Hand,NB3 F1F3F6,L Wrist,95a647e9-df77-4fb3-9d66-f57c21a33e1f,1424
+12_L_Hand_Little3_knuckle_28,12 L Hand / Little3 knuckle 28,12 L Hand,NB3 353942,L Wrist,fdc40a02-5d9d-4e12-a562-576cb51c279b,3968
+12_L_Hand_Little3_link_29,12 L Hand / Little3 link 29,12 L Hand,NB3 F1F3F6,L Wrist,be289a69-ee61-4a3b-adee-1620bb822399,1706
+12_L_Hand_Little3_tip_30,12 L Hand / Little3 tip 30,12 L Hand,NB3 F1F3F6,L Wrist,f6e0138a-9171-44c5-b5f4-6a30843a7228,3968
+12_L_Hand_Thumb1_knuckle_31,12 L Hand / Thumb1 knuckle 31,12 L Hand,NB3 353942,L Wrist,b1255004-1512-491d-87cb-4c806e64360c,3968
+12_L_Hand_Thumb1_link_32,12 L Hand / Thumb1 link 32,12 L Hand,NB3 F1F3F6,L Wrist,d38104ae-a5e6-47ae-b468-2394cda432d2,1064
+12_L_Hand_Thumb2_knuckle_33,12 L Hand / Thumb2 knuckle 33,12 L Hand,NB3 353942,L Wrist,bfdf168b-9386-4eb6-a72d-b0e4c1ba81d7,3968
+12_L_Hand_Thumb2_link_34,12 L Hand / Thumb2 link 34,12 L Hand,NB3 F1F3F6,L Wrist,f2e204eb-cbaa-492e-8c78-94f9d382b279,1040
+12_L_Hand_Thumb3_knuckle_35,12 L Hand / Thumb3 knuckle 35,12 L Hand,NB3 353942,L Wrist,08c6a240-8137-470c-90de-d78208e60825,3968
+12_L_Hand_Thumb3_link_36,12 L Hand / Thumb3 link 36,12 L Hand,NB3 F1F3F6,L Wrist,7ee84f47-d39c-471d-a6cd-9d0afdf7ee8b,1400
+12_L_Hand_Thumb3_tip_37,12 L Hand / Thumb3 tip 37,12 L Hand,NB3 F1F3F6,L Wrist,5bb44ad8-6908-4ea9-81f7-6219d34b0a7d,3968
+20_L_Thigh_Femur_01,20 L Thigh / Femur 01,20 L Thigh,NB3 353942,L Hip,c4c37825-8145-47eb-aefe-3fa543d32b5e,4272
+20_L_Thigh_Hamstring_inset_02,20 L Thigh / Hamstring inset 02,20 L Thigh,NB3 353942,L Hip,86295ffb-0280-415d-83b0-90ee463cd1a1,640
+20_L_Thigh_Swept_thigh_fairing_03,20 L Thigh / Swept thigh fairing 03,20 L Thigh,NB3 F1F3F6,L Hip,f559c4f5-12af-439a-b2c6-99961d1c305a,768
+20_L_Thigh_Patella_04,20 L Thigh / Patella 04,20 L Thigh,NB3 F1F3F6,L Hip,439444b9-f29e-48b0-a401-f18f5b950fbc,512
+21_L_Shin_Tibia_01,21 L Shin / Tibia 01,21 L Shin,NB3 10151C,L Knee,b17a90d7-ce27-4fef-bbe5-b03157dc5326,5098
+21_L_Shin_Calf_sleeve_02,21 L Shin / Calf sleeve 02,21 L Shin,NB3 353942,L Knee,6ccc47c8-8f43-4b25-90e5-fcb9c2878c57,2328
+21_L_Shin_Calf_barrel_03,21 L Shin / Calf barrel 03,21 L Shin,NB3 80868D,L Knee,3b43c51b-dff3-4452-be10-779a74bccea9,3184
+21_L_Shin_Calf_rod_04,21 L Shin / Calf rod 04,21 L Shin,NB3 80868D,L Knee,3536ae91-489f-49a0-a871-8871a1bff7fa,5520
+21_L_Shin_Calf_sleeve_05,21 L Shin / Calf sleeve 05,21 L Shin,NB3 353942,L Knee,abf4fd70-5879-409c-b65b-2579bab37039,2328
+21_L_Shin_Calf_barrel_06,21 L Shin / Calf barrel 06,21 L Shin,NB3 80868D,L Knee,fa61c9a0-a73e-4825-ac6b-8e6636f697bd,3192
+21_L_Shin_Calf_rod_07,21 L Shin / Calf rod 07,21 L Shin,NB3 80868D,L Knee,c5d9b92f-0c88-4260-932b-9292fc1ba64c,5504
+21_L_Shin_Achilles_piston_08,21 L Shin / Achilles piston 08,21 L Shin,NB3 353942,L Knee,d6ad3f86-a8bc-4a39-aaeb-1437391b9834,2436
+21_L_Shin_Achilles_rod_09,21 L Shin / Achilles rod 09,21 L Shin,NB3 80868D,L Knee,07c9d739-ccd6-4f2c-b519-577b4f785684,3736
+21_L_Shin_Calf_cowl_10,21 L Shin / Calf cowl 10,21 L Shin,NB3 F1F3F6,L Knee,a289b361-92da-42df-9cf4-6971d1d2f296,640
+21_L_Shin_Tibial_blade_11,21 L Shin / Tibial blade 11,21 L Shin,NB3 F1F3F6,L Knee,0fcc44bd-252d-4bd1-86ed-ee6390a06d41,640
+22_L_Foot_Ankle_boot_01,22 L Foot / Ankle boot 01,22 L Foot,NB3 353942,L Ankle,e0e9c75e-72f8-4ef8-9f95-b4bf441afce1,384
+22_L_Foot_Split_sole_02,22 L Foot / Split sole 02,22 L Foot,NB3 10151C,L Ankle,4bfaaea9-6077-4dfa-9ea7-3ea626ba7798,512
+22_L_Foot_Heel_wrap_03,22 L Foot / Heel wrap 03,22 L Foot,NB3 F1F3F6,L Ankle,70c0baff-e175-4ee8-827a-5298200b855f,384
+22_L_Foot_Instep_04,22 L Foot / Instep 04,22 L Foot,NB3 F1F3F6,L Ankle,bea60e0a-e901-4aa9-8a02-a6e6946eaab2,512
+22_L_Foot_Toe_cap_05,22 L Foot / Toe cap 05,22 L Foot,NB3 F1F3F6,L Ankle,f98c9769-b0f1-46ee-8dd9-86a3581d62c3,512
+06_R_Drives_Shoulder_0_01,06 R Drives / Shoulder 0 01,06 R Drives,NB3 10151C,Waist twist,f9eb02fc-4bf5-4251-8290-cdef82e8d119,1072
+06_R_Drives_Shoulder_1_02,06 R Drives / Shoulder 1 02,06 R Drives,NB3 353942,Waist twist,45291eb1-ca0f-4b02-86a7-da45866a7003,816
+06_R_Drives_Shoulder_2_03,06 R Drives / Shoulder 2 03,06 R Drives,NB3 80868D,Waist twist,00d072ba-aa33-47ee-bd01-ff86d6637bb4,432
+06_R_Drives_Shoulder_3_04,06 R Drives / Shoulder 3 04,06 R Drives,NB3 80868D,Waist twist,a53f6457-4f43-4b9e-8188-5df89efb4619,432
+06_R_Drives_Shoulder_4_05,06 R Drives / Shoulder 4 05,06 R Drives,NB3 353942,Waist twist,19098fa6-5718-44a2-99db-5b756d9b3963,528
+06_R_Drives_Shoulder_5_06,06 R Drives / Shoulder 5 06,06 R Drives,NB3 80868D,Waist twist,bdf67861-f708-4476-ae47-c76e322fc8dd,444
+06_R_Drives_Shoulder_6_07,06 R Drives / Shoulder 6 07,06 R Drives,NB3 353942,Waist twist,bf629c8a-290c-44b4-bb9d-b5bc2c425b98,460
+06_R_Drives_Elbow_0_08,06 R Drives / Elbow 0 08,06 R Drives,NB3 10151C,R Shoulder,f42db59a-f539-40a2-9fb4-43a9cc47c30b,1172
+06_R_Drives_Elbow_1_09,06 R Drives / Elbow 1 09,06 R Drives,NB3 353942,R Shoulder,ac951886-4fcf-40f1-9de7-17c92ed55312,816
+06_R_Drives_Elbow_2_10,06 R Drives / Elbow 2 10,06 R Drives,NB3 80868D,R Shoulder,065f0d2a-f179-4334-b708-793c53161b61,404
+06_R_Drives_Elbow_3_11,06 R Drives / Elbow 3 11,06 R Drives,NB3 80868D,R Shoulder,4b0ad1b9-0e8a-4d6b-9036-9e0ffca0be34,404
+06_R_Drives_Elbow_4_12,06 R Drives / Elbow 4 12,06 R Drives,NB3 353942,R Shoulder,43327205-fb77-4a1c-85bc-f7635f6b9ed8,528
+06_R_Drives_Elbow_5_13,06 R Drives / Elbow 5 13,06 R Drives,NB3 80868D,R Shoulder,ccf9d4ff-ec33-4d98-b12f-d984982f342c,400
+06_R_Drives_Elbow_6_14,06 R Drives / Elbow 6 14,06 R Drives,NB3 353942,R Shoulder,1be2ba83-c829-408d-a077-dbb08c4e23ae,268
+06_R_Drives_Wrist_0_15,06 R Drives / Wrist 0 15,06 R Drives,NB3 10151C,R Elbow,5409c0b8-8fdd-40d8-983c-4a115f9ea152,1392
+06_R_Drives_Wrist_1_16,06 R Drives / Wrist 1 16,06 R Drives,NB3 353942,R Elbow,79ffe144-7998-4264-8f14-ffd59d7206f5,1264
+06_R_Drives_Wrist_2_17,06 R Drives / Wrist 2 17,06 R Drives,NB3 80868D,R Elbow,d08ac967-19c3-406f-8d7b-baf5da570c4d,368
+06_R_Drives_Wrist_3_18,06 R Drives / Wrist 3 18,06 R Drives,NB3 80868D,R Elbow,a08df9ba-33ad-4e51-97e5-f8d1c23f71e4,368
+06_R_Drives_Wrist_4_19,06 R Drives / Wrist 4 19,06 R Drives,NB3 353942,R Elbow,2858029c-3f88-4100-acaf-da1be4a0c6cc,268
+06_R_Drives_Wrist_5_20,06 R Drives / Wrist 5 20,06 R Drives,NB3 80868D,R Elbow,e66d6d4f-a8db-48ae-981d-ba8cbb7d8c7e,160
+06_R_Drives_Wrist_6_21,06 R Drives / Wrist 6 21,06 R Drives,NB3 353942,R Elbow,eb950ced-bb9f-45b3-a4e7-ec654d6efad6,160
+06_R_Drives_Hip_0_22,06 R Drives / Hip 0 22,06 R Drives,NB3 10151C,Pelvis,df1c88dc-ded3-4f41-9d70-ae21783126f1,1584
+06_R_Drives_Hip_1_23,06 R Drives / Hip 1 23,06 R Drives,NB3 353942,Pelvis,7e1d3a4c-da90-46cc-9de3-0d6f8d18c146,1072
+06_R_Drives_Hip_2_24,06 R Drives / Hip 2 24,06 R Drives,NB3 80868D,Pelvis,67762bf9-32d0-459f-99e9-bafbf6feae72,444
+06_R_Drives_Hip_3_25,06 R Drives / Hip 3 25,06 R Drives,NB3 80868D,Pelvis,481972b6-989f-49f6-acf9-5dede52198d5,444
+06_R_Drives_Hip_4_26,06 R Drives / Hip 4 26,06 R Drives,NB3 353942,Pelvis,3852cf19-9844-472f-94f2-c6ba237b7131,528
+06_R_Drives_Hip_5_27,06 R Drives / Hip 5 27,06 R Drives,NB3 80868D,Pelvis,b70cc627-8291-47f2-9801-64cb56565235,444
+06_R_Drives_Hip_6_28,06 R Drives / Hip 6 28,06 R Drives,NB3 353942,Pelvis,ae8b32e6-7e09-43e7-adec-131dcbef78fe,268
+06_R_Drives_Knee_0_29,06 R Drives / Knee 0 29,06 R Drives,NB3 10151C,R Hip,ca966026-8e6b-4147-969b-8771101a3bd3,1456
+06_R_Drives_Knee_1_30,06 R Drives / Knee 1 30,06 R Drives,NB3 353942,R Hip,7c53405c-5b98-47dd-92ff-3443df4628b2,1072
+06_R_Drives_Knee_2_31,06 R Drives / Knee 2 31,06 R Drives,NB3 80868D,R Hip,b22b583f-a16a-46cf-a53d-93bb4b7a62d7,432
+06_R_Drives_Knee_3_32,06 R Drives / Knee 3 32,06 R Drives,NB3 80868D,R Hip,e23f6de9-3216-4f7e-b8ec-d519f9308fdb,432
+06_R_Drives_Knee_4_33,06 R Drives / Knee 4 33,06 R Drives,NB3 353942,R Hip,40e4fb8f-55fe-40f5-a9ed-d744bcf96492,528
+06_R_Drives_Knee_5_34,06 R Drives / Knee 5 34,06 R Drives,NB3 80868D,R Hip,c69c2740-4054-4912-bae6-215da766a38a,444
+06_R_Drives_Knee_6_35,06 R Drives / Knee 6 35,06 R Drives,NB3 353942,R Hip,fff79829-73a2-486a-a6a9-e12ba6bfb301,460
+06_R_Drives_Ankle_0_36,06 R Drives / Ankle 0 36,06 R Drives,NB3 10151C,R Knee,8491a3bd-1256-45bb-bd1d-717edc78dae7,1212
+06_R_Drives_Ankle_1_37,06 R Drives / Ankle 1 37,06 R Drives,NB3 353942,R Knee,0829c538-e54a-4af2-a511-29db34e55b7f,912
+06_R_Drives_Ankle_2_38,06 R Drives / Ankle 2 38,06 R Drives,NB3 80868D,R Knee,5b3d4ab8-faf9-4410-83bf-ddc92a6ec653,444
+06_R_Drives_Ankle_3_39,06 R Drives / Ankle 3 39,06 R Drives,NB3 80868D,R Knee,56a65f66-0059-4622-bf9b-9870a770656d,444
+06_R_Drives_Ankle_4_40,06 R Drives / Ankle 4 40,06 R Drives,NB3 353942,R Knee,c8875556-3602-4a4a-ab07-e30b46db585b,400
+06_R_Drives_Ankle_5_41,06 R Drives / Ankle 5 41,06 R Drives,NB3 80868D,R Knee,b2b9d6a2-2ecb-43cd-8893-0c5d58706e37,268
+06_R_Drives_Ankle_6_42,06 R Drives / Ankle 6 42,06 R Drives,NB3 353942,R Knee,3c30f36f-3771-4161-a587-066dcb23f09e,160
+06_R_Drives_Lumbar_conduit_43,06 R Drives / Lumbar conduit 43,06 R Drives,NB3 10151C,Pelvis,7e1cdc3e-c565-4ca0-9095-26204f7505e3,12570
+06_R_Drives_Rear_conduit_44,06 R Drives / Rear conduit 44,06 R Drives,NB3 10151C,Pelvis,5b5757f3-de18-46c2-a316-c5b6c60c03fc,12964
+10_R_Upper_arm_Deltoid_shell_01,10 R Upper arm / Deltoid shell 01,10 R Upper arm,NB3 F1F3F6,R Shoulder,efb5ec40-b20c-42cf-9b29-5afa3dd738a9,896
+10_R_Upper_arm_Biceps_coupling_02,10 R Upper arm / Biceps coupling 02,10 R Upper arm,NB3 10151C,R Shoulder,e6f7c963-d0d3-4585-adcd-16ce98b8300b,694
+10_R_Upper_arm_Biceps_sleeve_03,10 R Upper arm / Biceps sleeve 03,10 R Upper arm,NB3 F1F3F6,R Shoulder,bb1eabfe-fc7b-4609-bc48-f59170efb593,512
+10_R_Upper_arm_Elbow_stem_04,10 R Upper arm / Elbow stem 04,10 R Upper arm,NB3 353942,R Shoulder,e43cdb9f-a25e-459e-a732-07fcf35289a9,1552
+11_R_Forearm_Ulna_01,11 R Forearm / Ulna 01,11 R Forearm,NB3 353942,R Elbow,a919432b-e3fd-4cd3-bedf-d47d9d8f653d,3600
+11_R_Forearm_Elbow_scoop_02,11 R Forearm / Elbow scoop 02,11 R Forearm,NB3 F1F3F6,R Elbow,32c8760b-fe9e-486e-8338-71ac6d791b66,512
+11_R_Forearm_Cuff_seam_03,11 R Forearm / Cuff seam 03,11 R Forearm,NB3 10151C,R Elbow,dd3324dd-de79-4f78-82e4-de3728045e25,688
+11_R_Forearm_Wrist_taper_04,11 R Forearm / Wrist taper 04,11 R Forearm,NB3 F1F3F6,R Elbow,1ccda0bb-9b6b-4d5b-9e7b-2c92b7fd28fc,512
+11_R_Forearm_Cuff_channel_05,11 R Forearm / Cuff channel 05,11 R Forearm,NB3 10151C,R Elbow,2dc86d6c-ab0f-4704-9028-6182230dcd37,1884
+11_R_Forearm_Cuff_piston_06,11 R Forearm / Cuff piston 06,11 R Forearm,NB3 80868D,R Elbow,2348056e-6118-48c8-9d95-a21bf723daef,1212
+11_R_Forearm_Pushrod_07,11 R Forearm / Pushrod 07,11 R Forearm,NB3 353942,R Elbow,e2a62702-0761-41b5-afee-51fcc63d29d6,2700
+11_R_Forearm_Cuff_channel_08,11 R Forearm / Cuff channel 08,11 R Forearm,NB3 10151C,R Elbow,fc966f42-8541-4e55-8116-a37c9e11a8d8,1896
+11_R_Forearm_Cuff_piston_09,11 R Forearm / Cuff piston 09,11 R Forearm,NB3 80868D,R Elbow,a8589713-7536-4a41-b195-82ec711007cb,1104
+11_R_Forearm_Pushrod_10,11 R Forearm / Pushrod 10,11 R Forearm,NB3 353942,R Elbow,f1b1477c-06d9-405a-8865-a1e4c55fdfe5,2404
+12_R_Hand_Palm_01,12 R Hand / Palm 01,12 R Hand,NB3 353942,R Wrist,7a9074d4-6a90-4deb-81d7-12fe42adbe08,512
+12_R_Hand_Metacarpal_shield_02,12 R Hand / Metacarpal shield 02,12 R Hand,NB3 F1F3F6,R Wrist,87199953-b64c-41ce-82f4-ad90c9a337e7,512
+12_R_Hand_Index1_knuckle_03,12 R Hand / Index1 knuckle 03,12 R Hand,NB3 353942,R Wrist,97268ea3-edeb-426a-8f3c-fb8af4aa5448,3968
+12_R_Hand_Index1_link_04,12 R Hand / Index1 link 04,12 R Hand,NB3 F1F3F6,R Wrist,3d0b0990-9779-46d5-8306-7c24760189f3,1672
+12_R_Hand_Index2_knuckle_05,12 R Hand / Index2 knuckle 05,12 R Hand,NB3 353942,R Wrist,f95c3218-d607-412b-81e0-c90c3344ef8c,3968
+12_R_Hand_Index2_link_06,12 R Hand / Index2 link 06,12 R Hand,NB3 F1F3F6,R Wrist,f90aeddd-96cc-4109-a510-23b77b3c44c2,1644
+12_R_Hand_Index3_knuckle_07,12 R Hand / Index3 knuckle 07,12 R Hand,NB3 353942,R Wrist,5954ddac-ee1d-4897-8c86-5c188835d9f7,3968
+12_R_Hand_Index3_link_08,12 R Hand / Index3 link 08,12 R Hand,NB3 F1F3F6,R Wrist,93b00d49-fec9-46c1-b540-09debfdf57ca,1702
+12_R_Hand_Index3_tip_09,12 R Hand / Index3 tip 09,12 R Hand,NB3 F1F3F6,R Wrist,bd0af451-1058-438e-a79b-badcccf5a5d7,3968
+12_R_Hand_Middle1_knuckle_10,12 R Hand / Middle1 knuckle 10,12 R Hand,NB3 353942,R Wrist,e92dfeef-3074-45aa-a929-84f04f453810,3968
+12_R_Hand_Middle1_link_11,12 R Hand / Middle1 link 11,12 R Hand,NB3 F1F3F6,R Wrist,c6ad5ad0-55d6-4b0d-8b7a-35eacb1aa409,1644
+12_R_Hand_Middle2_knuckle_12,12 R Hand / Middle2 knuckle 12,12 R Hand,NB3 353942,R Wrist,972b9839-8100-4d7c-b776-25b91879f1d9,3968
+12_R_Hand_Middle2_link_13,12 R Hand / Middle2 link 13,12 R Hand,NB3 F1F3F6,R Wrist,dd76d6be-f764-4708-a85a-f0af438d35fc,1660
+12_R_Hand_Middle3_knuckle_14,12 R Hand / Middle3 knuckle 14,12 R Hand,NB3 353942,R Wrist,e2e3afb6-0c4e-4f6b-ae30-ed2ed9059bf8,3968
+12_R_Hand_Middle3_link_15,12 R Hand / Middle3 link 15,12 R Hand,NB3 F1F3F6,R Wrist,7c234cba-d734-4d6d-bc5f-32d0256497c9,1676
+12_R_Hand_Middle3_tip_16,12 R Hand / Middle3 tip 16,12 R Hand,NB3 F1F3F6,R Wrist,37e62a17-5b19-4955-a13e-b1d0ac4f9e48,3968
+12_R_Hand_Ring1_knuckle_17,12 R Hand / Ring1 knuckle 17,12 R Hand,NB3 353942,R Wrist,d6054f15-09ef-4542-8c89-20460339c598,3968
+12_R_Hand_Ring1_link_18,12 R Hand / Ring1 link 18,12 R Hand,NB3 F1F3F6,R Wrist,804a664f-5c6c-409f-ae36-fabca7ca7e65,1664
+12_R_Hand_Ring2_knuckle_19,12 R Hand / Ring2 knuckle 19,12 R Hand,NB3 353942,R Wrist,9b4b64b1-5edd-4278-8a23-f62a35986a05,3968
+12_R_Hand_Ring2_link_20,12 R Hand / Ring2 link 20,12 R Hand,NB3 F1F3F6,R Wrist,a5656289-76c7-475c-878e-6a39f546872e,1648
+12_R_Hand_Ring3_knuckle_21,12 R Hand / Ring3 knuckle 21,12 R Hand,NB3 353942,R Wrist,6d8e026d-0754-44e1-a774-d5dde57509b1,3968
+12_R_Hand_Ring3_link_22,12 R Hand / Ring3 link 22,12 R Hand,NB3 F1F3F6,R Wrist,53eebdc4-dab5-4cb8-8a7c-2861b2510e17,1688
+12_R_Hand_Ring3_tip_23,12 R Hand / Ring3 tip 23,12 R Hand,NB3 F1F3F6,R Wrist,34005e17-7e3e-4e4c-b972-ed5346cc24cf,3968
+12_R_Hand_Little1_knuckle_24,12 R Hand / Little1 knuckle 24,12 R Hand,NB3 353942,R Wrist,a5aa7ba9-e872-4cf3-8229-fe3dfd4a46c6,3968
+12_R_Hand_Little1_link_25,12 R Hand / Little1 link 25,12 R Hand,NB3 F1F3F6,R Wrist,bc0bcdc8-aee1-42ab-aba5-c171a23855cc,1040
+12_R_Hand_Little2_knuckle_26,12 R Hand / Little2 knuckle 26,12 R Hand,NB3 353942,R Wrist,99022fea-4b50-42d1-bbcf-5d4229455512,3968
+12_R_Hand_Little2_link_27,12 R Hand / Little2 link 27,12 R Hand,NB3 F1F3F6,R Wrist,110cf79b-df6e-4ee8-8c5a-1eac455f0d05,1462
+12_R_Hand_Little3_knuckle_28,12 R Hand / Little3 knuckle 28,12 R Hand,NB3 353942,R Wrist,2400dcc4-3cc0-4fa6-a607-1325168b714a,3968
+12_R_Hand_Little3_link_29,12 R Hand / Little3 link 29,12 R Hand,NB3 F1F3F6,R Wrist,abe81c21-2982-4ca8-abc6-0002a0419260,1664
+12_R_Hand_Little3_tip_30,12 R Hand / Little3 tip 30,12 R Hand,NB3 F1F3F6,R Wrist,af41c520-da49-4dc9-8817-e08c7ddaf649,3968
+12_R_Hand_Thumb1_knuckle_31,12 R Hand / Thumb1 knuckle 31,12 R Hand,NB3 353942,R Wrist,d419c683-26cf-42ae-9e49-893c597cc77c,3968
+12_R_Hand_Thumb1_link_32,12 R Hand / Thumb1 link 32,12 R Hand,NB3 F1F3F6,R Wrist,cdc219ed-7fb1-444b-8dc0-5b6af21b344a,1064
+12_R_Hand_Thumb2_knuckle_33,12 R Hand / Thumb2 knuckle 33,12 R Hand,NB3 353942,R Wrist,b4d69c1c-9a6a-489c-ba64-77ab26021b96,3968
+12_R_Hand_Thumb2_link_34,12 R Hand / Thumb2 link 34,12 R Hand,NB3 F1F3F6,R Wrist,bd0f1e7f-4443-4f64-a55f-cb35e619a4f9,1040
+12_R_Hand_Thumb3_knuckle_35,12 R Hand / Thumb3 knuckle 35,12 R Hand,NB3 353942,R Wrist,44156dd5-0c6b-4271-b8bf-3cce0125753b,3968
+12_R_Hand_Thumb3_link_36,12 R Hand / Thumb3 link 36,12 R Hand,NB3 F1F3F6,R Wrist,f825114f-0e66-419a-b9f7-6452081095fe,1388
+12_R_Hand_Thumb3_tip_37,12 R Hand / Thumb3 tip 37,12 R Hand,NB3 F1F3F6,R Wrist,0ca5fb2a-f2cf-488c-a3b7-b21c307fa7bf,3968
+20_R_Thigh_Femur_01,20 R Thigh / Femur 01,20 R Thigh,NB3 353942,R Hip,9b0530a9-85b0-4bdd-b721-78eb94cafae2,4286
+20_R_Thigh_Hamstring_inset_02,20 R Thigh / Hamstring inset 02,20 R Thigh,NB3 353942,R Hip,0f8084ca-1c25-4548-99a0-7ade372f6638,640
+20_R_Thigh_Swept_thigh_fairing_03,20 R Thigh / Swept thigh fairing 03,20 R Thigh,NB3 F1F3F6,R Hip,cd264c18-46f0-45de-8345-385535f44a1d,768
+20_R_Thigh_Patella_04,20 R Thigh / Patella 04,20 R Thigh,NB3 F1F3F6,R Hip,eb4cd718-28ed-4e86-bf3f-f61fb5d59cb4,512
+21_R_Shin_Tibia_01,21 R Shin / Tibia 01,21 R Shin,NB3 10151C,R Knee,33703718-1f29-4693-b0d5-35bbd4350b29,5102
+21_R_Shin_Calf_sleeve_02,21 R Shin / Calf sleeve 02,21 R Shin,NB3 353942,R Knee,471748e1-5098-4121-aa6f-d8d1896d43a6,2328
+21_R_Shin_Calf_barrel_03,21 R Shin / Calf barrel 03,21 R Shin,NB3 80868D,R Knee,ff538dcd-9e56-4b41-937c-f5546e76959d,3188
+21_R_Shin_Calf_rod_04,21 R Shin / Calf rod 04,21 R Shin,NB3 80868D,R Knee,97186c61-37c3-412d-881e-8cbfe20aed92,5532
+21_R_Shin_Calf_sleeve_05,21 R Shin / Calf sleeve 05,21 R Shin,NB3 353942,R Knee,3207edfe-1777-4647-b567-6598d63525d2,2316
+21_R_Shin_Calf_barrel_06,21 R Shin / Calf barrel 06,21 R Shin,NB3 80868D,R Knee,b8464059-21c8-408e-a8ce-6c2c6e40b397,3196
+21_R_Shin_Calf_rod_07,21 R Shin / Calf rod 07,21 R Shin,NB3 80868D,R Knee,334da784-1f65-4d73-bebc-52f2ae07aa16,5520
+21_R_Shin_Achilles_piston_08,21 R Shin / Achilles piston 08,21 R Shin,NB3 353942,R Knee,167c0f37-aea4-46ef-a2b5-93d92249e193,2436
+21_R_Shin_Achilles_rod_09,21 R Shin / Achilles rod 09,21 R Shin,NB3 80868D,R Knee,ca1d7a92-c736-4a73-958c-550f646ed3e1,3740
+21_R_Shin_Calf_cowl_10,21 R Shin / Calf cowl 10,21 R Shin,NB3 F1F3F6,R Knee,8dacbf65-5fbf-43ba-8c97-151738bf7b2d,640
+21_R_Shin_Tibial_blade_11,21 R Shin / Tibial blade 11,21 R Shin,NB3 F1F3F6,R Knee,c93f6d38-8eff-46c4-92be-cf43f46afbf4,640
+22_R_Foot_Ankle_boot_01,22 R Foot / Ankle boot 01,22 R Foot,NB3 353942,R Ankle,b5af7d18-a94f-4e83-8458-3eaef6cf8428,384
+22_R_Foot_Split_sole_02,22 R Foot / Split sole 02,22 R Foot,NB3 10151C,R Ankle,89e1c70c-1ae9-4062-b389-0ad0d3d3ff06,512
+22_R_Foot_Heel_wrap_03,22 R Foot / Heel wrap 03,22 R Foot,NB3 F1F3F6,R Ankle,74ee7450-7e38-412d-bede-75ba4b780646,384
+22_R_Foot_Instep_04,22 R Foot / Instep 04,22 R Foot,NB3 F1F3F6,R Ankle,6f4e44a2-1678-4d2c-8478-ad1bf7fcb346,512
+22_R_Foot_Toe_cap_05,22 R Foot / Toe cap 05,22 R Foot,NB3 F1F3F6,R Ankle,9a59aafe-871b-4ca5-9c18-2cd7180713f1,512
+06_L_Drives_Hip_axle_01,06 L Drives / Hip axle 01,06 L Drives,NB3 353942,Pelvis,99f08004-cc36-48cc-9d71-62f51eda16f3,1776
+06_L_Drives_Shoulder_shaft_02,06 L Drives / Shoulder shaft 02,06 L Drives,NB3 10151C,Waist twist,3c785cd1-6b6c-4e48-80d2-37564e20657d,1168
+06_L_Drives_Ankle_pin_03,06 L Drives / Ankle pin 03,06 L Drives,NB3 80868D,L Knee,17d3d742-34e7-4d5b-996e-40d11fc4aca0,1500
+06_L_Drives_Heel_linkage_04,06 L Drives / Heel linkage 04,06 L Drives,NB3 353942,L Knee,c2a3ba75-7115-4f79-9b61-1d17bd42fc24,1064
+06_L_Drives_Elbow_band_643_05,06 L Drives / Elbow band 643 05,06 L Drives,NB3 80868D,L Shoulder,cd4035b1-c659-4015-9d19-84cb7033e735,444
+06_L_Drives_Elbow_band_664_06,06 L Drives / Elbow band 664 06,06 L Drives,NB3 80868D,L Shoulder,026553d2-6513-4909-bad1-110babcdeb6f,444
+20_L_Thigh_Lateral_hip_guard_01,20 L Thigh / Lateral hip guard 01,20 L Thigh,NB3 F1F3F6,L Hip,d065df72-7c42-400a-b089-63516af6ebd8,640
+20_L_Thigh_Femur_front_insert_02,20 L Thigh / Femur front insert 02,20 L Thigh,NB3 353942,L Hip,00fd9413-0478-4e3e-aa36-6fb78f262543,384
+21_L_Shin_Inner_tendon_01,21 L Shin / Inner tendon 01,21 L Shin,NB3 353942,L Knee,4d325252-4a84-49bf-82d8-c61135f0328f,2900
+22_L_Foot_Toe_hinge_01,22 L Foot / Toe hinge 01,22 L Foot,NB3 80868D,L Ankle,483b39fe-4145-41bb-87ca-6e75dc16c46e,2920
+10_L_Upper_arm_Biceps_panel_seam_01,10 L Upper arm / Biceps panel seam 01,10 L Upper arm,NB3 80868D,L Shoulder,f6b0d514-4ed9-4956-aa60-4a77577f46b5,20260
+11_L_Forearm_Actuator_cap_01,11 L Forearm / Actuator cap 01,11 L Forearm,NB3 353942,L Elbow,88ba050f-381d-4c5d-9ed3-a0fad4a28a62,270
+11_L_Forearm_Actuator_base_02,11 L Forearm / Actuator base 02,11 L Forearm,NB3 353942,L Elbow,2894f467-c88a-4371-a8b5-f1f37b114cbc,362
+11_L_Forearm_Actuator_cap_03,11 L Forearm / Actuator cap 03,11 L Forearm,NB3 353942,L Elbow,15a5ce50-581b-409f-8e44-ee490711d3da,270
+11_L_Forearm_Actuator_base_04,11 L Forearm / Actuator base 04,11 L Forearm,NB3 353942,L Elbow,ff481eb1-60e7-49ca-a2b0-8e43ea330b04,270
+06_R_Drives_Hip_axle_01,06 R Drives / Hip axle 01,06 R Drives,NB3 353942,Pelvis,780a504e-f3fc-43df-bcdf-769fd8039677,1792
+06_R_Drives_Shoulder_shaft_02,06 R Drives / Shoulder shaft 02,06 R Drives,NB3 10151C,Waist twist,63c6222f-a83a-4844-bfee-ef2f7fc158f1,1168
+06_R_Drives_Ankle_pin_03,06 R Drives / Ankle pin 03,06 R Drives,NB3 80868D,R Knee,74b0e7d4-3e95-416e-b071-4633b2944fb1,1504
+06_R_Drives_Heel_linkage_04,06 R Drives / Heel linkage 04,06 R Drives,NB3 353942,R Knee,45e940de-7f64-43bd-b004-8c7c10240bce,1064
+06_R_Drives_Elbow_band_643_05,06 R Drives / Elbow band 643 05,06 R Drives,NB3 80868D,R Shoulder,b8f83c9e-6b2b-4b55-b5c0-14a50bd91b7d,444
+06_R_Drives_Elbow_band_664_06,06 R Drives / Elbow band 664 06,06 R Drives,NB3 80868D,R Shoulder,462257ca-c4e5-4df0-a7eb-e3b03c913ee2,444
+20_R_Thigh_Lateral_hip_guard_01,20 R Thigh / Lateral hip guard 01,20 R Thigh,NB3 F1F3F6,R Hip,5685b842-ecf5-4308-8077-b4266cc3818f,640
+20_R_Thigh_Femur_front_insert_02,20 R Thigh / Femur front insert 02,20 R Thigh,NB3 353942,R Hip,cea69a79-7f71-48dc-9bbc-081ee7bfd476,384
+21_R_Shin_Inner_tendon_01,21 R Shin / Inner tendon 01,21 R Shin,NB3 353942,R Knee,2d0734b0-38e6-40ce-a487-eccb4d07885d,2888
+22_R_Foot_Toe_hinge_01,22 R Foot / Toe hinge 01,22 R Foot,NB3 80868D,R Ankle,c8daef6d-4c5b-4a00-ad0e-d9b32e272637,2932
+10_R_Upper_arm_Biceps_panel_seam_01,10 R Upper arm / Biceps panel seam 01,10 R Upper arm,NB3 80868D,R Shoulder,85bafd66-25ff-4b64-96ec-a7e2003c566a,20260
+11_R_Forearm_Actuator_cap_01,11 R Forearm / Actuator cap 01,11 R Forearm,NB3 353942,R Elbow,2d863a1f-6192-4afb-9682-9a3d4f652ed6,362
+11_R_Forearm_Actuator_base_02,11 R Forearm / Actuator base 02,11 R Forearm,NB3 353942,R Elbow,6d1c3551-b95f-47c9-bbf4-073a9577f04d,270
+11_R_Forearm_Actuator_cap_03,11 R Forearm / Actuator cap 03,11 R Forearm,NB3 353942,R Elbow,0981e7bf-7d71-4d88-b043-0e49d3e5e3bf,362
+11_R_Forearm_Actuator_base_04,11 R Forearm / Actuator base 04,11 R Forearm,NB3 353942,R Elbow,9559ecdd-3862-4500-b1a8-513d2fecb4c0,362
+04_Lumbar_Waist_carriage_01,04 Lumbar / Waist carriage 01,04 Lumbar,NB3 353942,Pelvis,750040e9-716c-484e-b9eb-dde502fba9c6,384
+04_Lumbar_Rear_lumbar_joint_02,04 Lumbar / Rear lumbar joint 02,04 Lumbar,NB3 10151C,Pelvis,f82aa695-333b-4a10-8f19-3eb9f3e89876,256

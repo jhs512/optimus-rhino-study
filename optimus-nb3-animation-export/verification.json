@@ -1,0 +1,36 @@
+{
+  "types": {
+    "Mesh": 49,
+    "Brep": 236
+  },
+  "tri": 617074,
+  "counts": {
+    "Neck yaw": 4,
+    "Waist twist": 26,
+    "Pelvis": 31,
+    "L Shoulder": 14,
+    "L Elbow": 21,
+    "L Hip": 13,
+    "L Knee": 21,
+    "L Wrist": 37,
+    "L Ankle": 6,
+    "R Shoulder": 14,
+    "R Elbow": 21,
+    "R Hip": 13,
+    "R Knee": 21,
+    "R Wrist": 37,
+    "R Ankle": 6
+  },
+  "xyz": [
+    -326.08840948211537,
+    -151.50125442891442,
+    5.669649749684424e-7,
+    326.08840948211537,
+    152.94411778450012,
+    1729.9999956859958
+  ],
+  "error": 0.0000591278076171875,
+  "maxBounds": 0.041510820388793945,
+  "worst": "03 Thorax / Shoulder welt 06",
+  "issues": []
+}
